@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaswanthan KS — Cloud DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Jaswanthan KS<span class="dot"></span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Let's Talk</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mob-link">About</a>
+      <a href="#skills" class="mob-link">Skills</a>
+      <a href="#projects" class="mob-link">Projects</a>
+      <a href="#experience" class="mob-link">Experience</a>
+      <a href="#contact" class="mob-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        <span>Open to Opportunities</span>
+      </div>
+      <h1 class="hero-name reveal delay-1">
+        Jaswanthan&nbsp;<em>KS</em>
+      </h1>
+      <p class="hero-title reveal delay-2">Aspiring Cloud & DevOps Engineer | Data Analytics Enthusiast</p>
+   <p class="hero-tagline reveal delay-3">
+  Building scalable cloud infrastructure,<br />automation-driven systems, and data analytics solutions.
+</p>
+      <div class="hero-actions reveal delay-4">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+      <div class="hero-stats reveal delay-5">
+        <div class="stat">
+          <span class="stat-num">4+</span>
+          <span class="stat-label">Internships</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">AWS</span>
+          <span class="stat-label">Certified Focus</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label reveal">About</div>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <h2 class="section-heading">Crafting My Brain<br />in AWS Cloud and Data Analytics</h2>
+        </div>
+        <div class="about-right reveal delay-1">
+          <p class="about-text">
+  I'm an aspiring Cloud DevOps Engineer with hands-on experience across AWS, Terraform, 
+  CI/CD pipelines, Linux administration, and data analytics. I operate at the intersection 
+  of infrastructure, automation, and data — building systems that are resilient, scalable, 
+  cost-efficient, and capable of generating actionable insights.
+</p>
+<p class="about-text">
+  From provisioning VPCs with modular Terraform to deploying serverless websites on S3 + 
+  CloudFront, I design solutions that reduce operational overhead and improve reliability. 
+  Alongside this, I leverage data analytics to monitor performance, optimize workflows, 
+  and drive data-informed decision-making. I'm passionate about turning complex 
+  infrastructure and data into clean, repeatable, and impactful solutions.
+</p>
+          <div class="about-tags">
+            <span class="tag">AWS</span>
+            <span class="tag">Terraform</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Jenkins</span>
+            <span class="tag">Automation</span>
+            <span class="tag">Data Analytics </span>
+            <span class="tag">Power BI</span>
+            <span class="tag">Tableau</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Python[BASIC]</span>
+            <span class="tag">MatPlotLib</span>
+            <span class="tag">Seaborn</span>
+            <span class="tag">Numpy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label reveal">Skills</div>
+      <h2 class="section-heading reveal">Technology Stack</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3 class="skill-card-title">Programming</h3>
+          <div class="skill-pills">
+            <span class="pill accent">SQL</span>
+            <span class="pill accent">Python</span>
+            <span class="pill accent">Java</span>
+            <span class="pill accent">HTML</span>
+            <span class="pill accent">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-1">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <h3 class="skill-card-title">Linux</h3>
+          <div class="skill-pills">
+            <span class="pill accent">RHEL System</span>
+            <span class="pill accent">systemctl</span>
+            <span class="pill accent">systemctl</span>
+            <span class="pill accent">journalctl</span>
+            <span class="pill accent">grep</span>
+            <span class="pill accent">awk</span>
+            <span class="pill accent">sed</span>
+            <span class="pill accent">netstat</span>
+            <span class="pill accent">Mounting and Unmounting</span>
+            <span class="pill accent">ACL Permissions</span>
+            <span class="pill accent">SSH</span>
+            <span class="pill accent">Process and Service Management</span>
+            <span class="pill accent">Logical Volume Management</span>
+            <span class="pill accent">DHCP , DNS , OSI Layering</span>
+            <span class="pill accent">Cron and AT Scheduling</span>
+            <span class="pill accent">Password policies and IAM</span>
+
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3 class="skill-card-title">Data Analytics </h3>
+          <div class="skill-pills">
+            <span class="pill accent">MatPlotLib</span>
+            <span class="pill accent">Seaborn</span>
+            <span class="pill accent">Numpy</span>
+            <span class="pill accent">Numpy</span>
+            <span class="pill accent">Sklearn</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-2">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <h3 class="skill-card-title">Cloud & DevOps</h3>
+          <div class="skill-pills">
+            <span class="pill accent">AWS EC2</span>
+            <span class="pill accent">S3</span>
+            <span class="pill accent">IAM</span>
+            <span class="pill accent">CloudFront</span>
+            <span class="pill accent">Terraform</span>
+            <span class="pill accent">Jenkins</span>
+            <span class="pill accent">CI/CD</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-label reveal">Projects</div>
+      <h2 class="section-heading reveal">Selected Work</h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-num">01</div>
+          <div class="project-body">
+            <h3 class="project-title">Terraform AWS VPC Creation</h3>
+            <p class="project-desc">
+              Designed and provisioned a production-grade AWS VPC with subnets, route tables, 
+              internet gateways, and security groups using modular Terraform code — dramatically 
+              reducing configuration drift and manual errors.
+            </p>
+            <div class="project-tags">
+              <span class="ptag">Terraform</span>
+              <span class="ptag">AWS VPC</span>
+              <span class="ptag">EC2</span>
+              <span class="ptag">IAM</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Jaswanthanks/VPC_Creation-terraform.git" target="_blank" class="project-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-1">
+          <div class="project-num">02</div>
+          <div class="project-body">
+            <h3 class="project-title">Hosting NODE.js using DOCKER</h3>
+            <p class="project-desc">
+              Containerized and deployed a Node.js application using Docker, enabling consistent runtime environments and streamlined deployment — optimized application portability and reduced environment-related issues across development and production.
+            </p>
+            <div class="project-tags">
+              <span class="ptag">AWS S3</span>
+              <span class="ptag">CloudFront</span>
+              <span class="ptag">Route53</span>
+              <span class="ptag">HTTPS</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Jaswanthanks/NodeJs-app.git" target="_blank" class="project-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-2">
+          <div class="project-num">03</div>
+          <div class="project-body">
+            <h3 class="project-title">NGINX WebHosting in JENKINS</h3>
+            <p class="project-desc">
+              Implemented a CI/CD pipeline using Jenkins and Nginx to automate application deployment — configured Jenkins jobs for build and deployment workflows, and used Nginx as a reverse proxy to serve applications efficiently, improving deployment speed and reliability.
+            </p>
+            <div class="project-tags">
+              <span class="ptag">Jenkins</span>
+              <span class="ptag">NGINX</span>
+              <span class="ptag">AWS</span>
+              <span class="ptag">Scripting</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Jaswanthanks/Nginx_Jenkins.git" target="_blank" class="project-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              GitHub
+            </a>
+
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-3">
+          <div class="project-num">04</div>
+          <div class="project-body">
+            <h3 class="project-title">Apple Stock Prediction Project</h3>
+            <p class="project-desc">
+              Developed a stock price prediction model using Python, leveraging Pandas for data preprocessing and visualization libraries to analyze historical trends — applied machine learning techniques to forecast price movements, improving predictive accuracy and enabling data-driven investment insights.
+            </p>
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Pandas</span>
+              <span class="ptag">Plotly</span>
+              <span class="ptag">EDA</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Jaswanthanks/Stock_Price_Prediction.git" target="_blank" class="project-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              GitHub
+            </a>
+
+          </div>
+        </div>
+
+
+        <div class="project-card reveal delay-4">
+          <div class="project-num">04</div>
+          <div class="project-body">
+            <h3 class="project-title">SuperStore Sales Report</h3>
+            <p class="project-desc">
+Our most recent sales data showcases a range of products from furniture to office supplies and technology, reflecting the diverse demands in the market.
+The West region emerged as a significant contributor to the overall sales figures
+Furniture appears to be a lucrative category, with items leading the sales charts.
+Each sale tells a story of customer preferences and market </p>
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Pandas</span>
+              <span class="ptag">Numpy</span>
+              <span class="ptag">EDA</span>
+              <span class="ptag">Power BI</span>
+
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://www.linkedin.com/posts/jaswanthanks_salesanalysis-datainsights-markettrends-share-7226086537090777088-RTXm?utm_source=share&utm_medium=member_desktop&rcm=ACoAADr6LXkB19_6vdUv7e_W5Lxry-zNAsC3si4" target="_blank" class="project-link">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+  <rect x="2" y="9" width="4" height="12"></rect>
+  <circle cx="4" cy="4" r="2"></circle>
+</svg>              LinkedIn
+            </a>
+
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-5">
+          <div class="project-num">04</div>
+          <div class="project-body">
+            <h3 class="project-title">E-commerce Data Analysis Report</h3>
+            <p class="project-desc">
+In the dynamic world of e-commerce, data analysis is crucial for:
+Understanding consumer behavior
+Optimizing marketing strategies
+Enhancing business operations
+<br>
+<br>
+Our comprehensive report focuses on:
+Data Preparation: Ensuring accuracy by cleaning and standardizing data.
+Analysis & Visualization: Transforming data into actionable insights.
+Analysis and Visualization tools: Big Query , Looker Studio
+<br>
+<br>
+Key Findings:
+Peak Sales Month: August 2023, with the Sports category leading in sales volume.
+Top Region: Asia Pacific achieved the highest sales figures.
+Shipping Costs: Latin America had the highest average shipping cost.
+Customer Retention: An impressive 100% repeat purchase rate.</p>
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Pandas</span>
+              <span class="ptag">Numpy</span>
+              <span class="ptag">EDA</span>
+              <span class="ptag">Power BI</span>
+
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://www.linkedin.com/posts/jaswanthanks_ecommerce-sales-report-ugcPost-7229395147912830976-UAGH?utm_source=share&utm_medium=member_desktop&rcm=ACoAADr6LXkB19_6vdUv7e_W5Lxry-zNAsC3si4" target="_blank" class="project-link">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+  <rect x="2" y="9" width="4" height="12"></rect>
+  <circle cx="4" cy="4" r="2"></circle>
+</svg>              LinkedIn
+            </a>
+
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-label reveal">Experience</div>
+      <h2 class="section-heading reveal">Career Timeline</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-company">Teleapps</span>
+              <span class="timeline-period">Internship</span>
+            </div>
+            <h3 class="timeline-role">Software Engineer Intern</h3>
+            <p class="timeline-desc">
+              Developed automation systems using Java Spring Boot, built REST APIs, and contributed 
+              to backend services. Gained experience in enterprise-grade application architecture.
+            </p>
+            <div class="timeline-tags">
+              <span class="ttag">Java</span>
+              <span class="ttag">Spring Boot</span>
+              <span class="ttag">Automation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-company">Standard Chartered</span>
+              <span class="timeline-period">Apprenticeship</span>
+            </div>
+            <h3 class="timeline-role">GBS Apprentice</h3>
+            <p class="timeline-desc">
+              Contributed to frontend development initiatives within the Global Business Services 
+              division. Worked on UI components and improved user-facing applications.
+            </p>
+            <div class="timeline-tags">
+              <span class="ttag">Frontend</span>
+              <span class="ttag">HTML/CSS</span>
+              <span class="ttag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-company">Rao's Infotech</span>
+              <span class="timeline-period">Internship</span>
+            </div>
+            <h3 class="timeline-role">Machine Learning Intern</h3>
+            <p class="timeline-desc">
+              Applied NLP techniques and video analysis pipelines to solve real-world ML problems. 
+              Worked with Python-based ML frameworks to build and evaluate models.
+            </p>
+            <div class="timeline-tags">
+              <span class="ttag">Python</span>
+              <span class="ttag">NLP</span>
+              <span class="ttag">Video Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-company">Cognifyz</span>
+              <span class="timeline-period">Internship</span>
+            </div>
+            <h3 class="timeline-role">Data Analytics Intern</h3>
+            <p class="timeline-desc">
+              Performed exploratory data analysis on structured datasets and built interactive 
+              dashboards using Plotly and Pandas to support data-driven decision-making.
+            </p>
+            <div class="timeline-tags">
+              <span class="ttag">EDA</span>
+              <span class="ttag">Pandas</span>
+              <span class="ttag">Dashboards</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-label reveal">Contact</div>
+      <h2 class="section-heading reveal">Let's Build Something.</h2>
+      <p class="contact-sub reveal delay-1">
+        Whether it's a DevOps role, cloud project, or just a conversation — I'm always open.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-left reveal delay-1">
+          <div class="contact-links">
+            <a href="mailto:jaswanthanks@gmail.com" class="contact-link-item">
+              <div class="cli-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="cli-text">
+                <span class="cli-label">First Email</span>
+                <span class="cli-value">jaswanthanks@gmail.com</span>
+              </div>
+              <span class="cli-arrow">↗</span>
+            </a>
+            <a href="mailto:jaswanthanks@gmail.com" class="contact-link-item">
+              <div class="cli-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="cli-text">
+                <span class="cli-label">Second Email</span>
+                <span class="cli-value">jaswanthwork75@gmail.com</span>
+              </div>
+              <span class="cli-arrow">↗</span>
+            </a>
+
+             
+            <a href="https://www.linkedin.com/in/jaswanthanks/" target="_blank" class="contact-link-item">
+              <div class="cli-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </div>
+              <div class="cli-text">
+                <span class="cli-label">LinkedIn</span>
+                <span class="cli-value">jaswanthanks</span>
+              </div>
+              <span class="cli-arrow">↗</span>
+            </a>
+            <a href="https://github.com/Jaswanthanks" target="_blank" class="contact-link-item">
+              <div class="cli-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </div>
+              <div class="cli-text">
+                <span class="cli-label">GitHub</span>
+                <span class="cli-value">Jaswanthanks</span>
+              </div>
+              <span class="cli-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">JASWANTHAN KS<span class="dot">.</span></span>
+        <p class="footer-copy">© 2025 Jaswanthan KS. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://github.com/Jaswanthanks" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/jaswanthanks/" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
